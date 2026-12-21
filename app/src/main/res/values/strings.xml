@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Ecos</string>
+    <string name="app_tagline">Frases que se quedan en el silencio</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hoy</string>
+    <string name="nav_archive">Archivo</string>
+    <string name="nav_music">Música</string>
+    <string name="nav_widget">Widget</string>
+
+    <!-- Music -->
+    <string name="music_title">Banda sonora</string>
+    <string name="music_subtitle">Reproduce música directamente dentro de Ecos mientras lees las frases.</string>
+    <string name="music_filter_all">Todas</string>
+    <string name="music_filter_heartbreak">Desamor</string>
+    <string name="music_filter_marvel">Marvel</string>
+    <string name="music_filter_favorites">Favoritas</string>
+    <string name="music_filter_local">Mis canciones</string>
+    <string name="music_featured_badge">Destacada</string>
+    <string name="local_section_badge">Completas</string>
+    <string name="local_section_title">Tus canciones completas</string>
+    <string name="local_section_subtitle">Elige archivos MP3 o audio de tu teléfono para escucharlos enteros y en segundo plano mientras lees.</string>
+    <string name="local_add_button">Añadir MP3 / audio</string>
+    <string name="local_full_song_badge">Completa</string>
+    <string name="local_added_toast">Se añadieron %1$d canción(es) a tu biblioteca</string>
+    <string name="local_removed_toast">Canción quitada de tu lista</string>
+    <string name="local_empty_hint">Aún no has añadido archivos propios. Pulsa «Añadir MP3 / audio» para cargar tus canciones.</string>
+    <string name="local_background_badge">Fondo de Ecos</string>
+    <string name="local_set_bg_toast">Fijada como canción de fondo en bucle al abrir Ecos</string>
+    <string name="local_unset_bg_toast">Canción de fondo desactivada</string>
+    <string name="cd_set_background_track">Fijar o quitar como canción de fondo al abrir la app</string>
+    <string name="cd_remove_local_track">Quitar canción de la lista</string>
+    <string name="cd_previous_track">Canción anterior</string>
+    <string name="music_play_in_app">Reproducir aquí</string>
+    <string name="music_pause_in_app">Pausar</string>
+    <string name="music_playing_now">Sonando…</string>
+    <string name="music_loading_preview">Cargando audio…</string>
+    <string name="music_preview_badge">Adelanto 30s</string>
+    <string name="music_listen_spotify">Spotify</string>
+    <string name="music_listen_youtube">YouTube</string>
+    <string name="music_empty_favorites_title">Sin canciones favoritas aún</string>
+    <string name="music_empty_favorites_subtitle">Marca con un corazón las canciones que te acompañen mientras lees.</string>
+    <string name="music_external_notice">Para respetar derechos de autor, las canciones comerciales reproducen adelantos oficiales de 30 segundos dentro de la app (con avance automático) y también puedes activar el ambiente continuo sin internet.</string>
+    <string name="music_open_error">No se encontró una aplicación para abrir este enlace.</string>
+    <string name="music_auto_advance_title">Repetición de canciones</string>
+    <string name="music_auto_advance_subtitle">Elige si deseas repetir la canción actual o toda la lista</string>
+    <string name="music_repeat_off">No</string>
+    <string name="music_repeat_all">Lista</string>
+    <string name="music_repeat_one">Una</string>
+    <string name="cd_repeat_mode">Cambiar modo de repetición</string>
+    <string name="ambient_track_title">Lluvia y acordes nocturnos</string>
+    <string name="ambient_track_subtitle">Ambiente continuo · Sin conexión</string>
+    <string name="ambient_card_badge">Continuo</string>
+    <string name="ambient_card_desc">Música ambiental suave en bucle infinito para acompañar tu lectura sin interrupciones.</string>
+    <string name="ambient_play">Escuchar ambiente</string>
+    <string name="ambient_pause">Pausar ambiente</string>
+    <string name="cd_favorite_track">Marcar o desmarcar canción como favorita</string>
+    <string name="cd_play_pause">Reproducir o pausar</string>
+    <string name="cd_next_track">Siguiente canción</string>
+    <string name="cd_close_player">Cerrar reproductor</string>
+
+    <!-- Widget -->
+    <string name="widget_description">Frase diaria de desamor profundo con acceso directo para reflexionar.</string>
+    <string name="widget_badge_daily">Frase del día</string>
+    <string name="widget_action_more">Ver más</string>
+    <string name="widget_action_refresh_cd">Cambiar frase diaria</string>
+    <string name="widget_preview_title">Widget de inicio</string>
+    <string name="widget_preview_subtitle">Así luce tu frase diaria en la pantalla principal.</string>
+    <string name="widget_add_button">Añadir a la pantalla de inicio</string>
+    <string name="widget_refresh_button">Siguiente frase del día</string>
+    <string name="widget_style_label">Estilo del widget</string>
+    <string name="widget_style_night">Noche</string>
+    <string name="widget_style_ash">Ceniza</string>
+    <string name="widget_auto_daily_title">Actualización diaria automática</string>
+    <string name="widget_auto_daily_subtitle">Cambia la frase cada día con una reflexión distinta</string>
+    <string name="widget_added_hint">Mantén presionada tu pantalla de inicio → Widgets → Ecos para fijarlo si tu lanzador no muestra la confirmación.</string>
+    <string name="widget_updated_toast">Widget actualizado con esta frase</string>
+    <string name="widget_last_updated">Actualizado: %1$s</string>
+    <string name="widget_active_badge">Activa en tu widget</string>
+    <string name="widget_pin_success">Se solicitó añadir el widget a tu pantalla de inicio.</string>
+    <string name="widget_pin_unsupported">Tu pantalla de inicio no permite añadir widgets automáticamente. Hazlo desde el menú de Widgets de tu teléfono.</string>
+    <string name="widget_size_note">Compatible con tamaños medianos y grandes (redimensionable).</string>
+
+    <!-- Today / Generator -->
+    <string name="today_section_daily">Frase del día</string>
+    <string name="today_section_generate">Escribir un nuevo eco</string>
+    <string name="today_generate_subtitle">Elige una emoción o cuenta brevemente qué pesa hoy.</string>
+    <string name="today_prompt_placeholder">Ej: extrañar a alguien que todavía existe…</string>
+    <string name="today_prompt_label">Tu sentir (opcional)</string>
+    <string name="today_generate_button">Generar frase</string>
+    <string name="today_generating">Buscando palabras en el silencio…</string>
+    <string name="today_retry">Reintentar</string>
+    <string name="today_action_details">Ver reflexión</string>
+    <string name="today_action_pin_widget">Fijar en widget</string>
+    <string name="today_action_save">Guardar</string>
+    <string name="today_action_saved">Guardada</string>
+    <string name="today_action_share">Compartir</string>
+    <string name="today_action_copy">Copiar</string>
+    <string name="today_copied_toast">Frase copiada</string>
+
+    <!-- Emotions -->
+    <string name="emotion_all">Todas</string>
+    <string name="emotion_silencio">Silencio</string>
+    <string name="emotion_nostalgia">Nostalgia</string>
+    <string name="emotion_despedida">Despedida</string>
+    <string name="emotion_olvido">Olvido</string>
+    <string name="emotion_herida">Herida</string>
+    <string name="emotion_aceptacion">Aceptación</string>
+
+    <!-- Archive -->
+    <string name="archive_title">Archivo personal</string>
+    <string name="archive_subtitle">Cada eco que decidiste conservar</string>
+    <string name="archive_filter_all">Todas</string>
+    <string name="archive_filter_favorites">Favoritas</string>
+    <string name="archive_empty_title">Aún no has guardado frases</string>
+    <string name="archive_empty_subtitle">Marca con un corazón las frases que resuenen contigo para volver a leerlas en calma.</string>
+    <string name="archive_delete_cd">Eliminar frase</string>
+    <string name="archive_deleted_toast">Frase eliminada del archivo</string>
+
+    <!-- Detail -->
+    <string name="detail_back_cd">Volver</string>
+    <string name="detail_reflection_title">Para pensar en calma</string>
+    <string name="detail_question_title">Pregunta de la noche</string>
+    <string name="detail_note_title">Tu reflexión personal</string>
+    <string name="detail_note_placeholder">Escribe lo que esta frase te hizo recordar…</string>
+    <string name="detail_note_save">Guardar nota</string>
+    <string name="detail_note_saved_toast">Reflexión guardada</string>
+    <string name="detail_from_widget_badge">Desde tu widget diario</string>
+    <string name="detail_source_ai">Creada ahora</string>
+    <string name="detail_source_archive">Archivo diario</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_background">Ilustración nocturna de héroe bajo la lluvia</string>
+    <string name="cd_empty_illustration">Pétalo seco junto a una plumilla antigua</string>
+    <string name="cd_favorite_toggle">Marcar o desmarcar como favorita</string>
+    <string name="cd_share_quote">Compartir frase</string>
+    <string name="cd_copy_quote">Copiar frase</string>
+    <string name="cd_pin_widget">Fijar frase en el widget diario</string>
+</resources>

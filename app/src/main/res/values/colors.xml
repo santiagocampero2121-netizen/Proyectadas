@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ecos_obsidian">#0D0E12</color>
+    <color name="ecos_midnight">#15171F</color>
+    <color name="ecos_dusk">#1D202A</color>
+    <color name="ecos_ash_surface">#232026</color>
+    <color name="ecos_ash_end">#18161C</color>
+    <color name="ecos_alabaster">#F2EDE4</color>
+    <color name="ecos_mist">#A7ABB8</color>
+    <color name="ecos_rosewood">#C87D72</color>
+    <color name="ecos_champagne">#E2C1AD</color>
+    <color name="ecos_outline">#2E3240</color>
+    <color name="ecos_badge_fill">#2AFFFFFF</color>
+    <color name="ecos_on_accent">#1A1110</color>
+</resources>

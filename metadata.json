@@ -1,0 +1,6 @@
+{
+  "name": "Ecos",
+  "description": "Frases profundas de desamor que invitan a reflexionar, con widget diario y colección personal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
